@@ -1,0 +1,3 @@
+service: geo-service
+dependencies:
+  - config-service
